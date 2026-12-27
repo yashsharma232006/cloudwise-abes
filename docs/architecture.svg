@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" font-family="Inter, Segoe UI, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eef2ff"/>
+    </linearGradient>
+    <linearGradient id="header" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="680" fill="url(#bg)"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="1200" height="82" fill="url(#header)"/>
+  <text x="40" y="38" fill="#ffffff" font-size="24" font-weight="800">CloudWise — System &amp; Cloud Architecture</text>
+  <text x="40" y="62" fill="#bfdbfe" font-size="13" font-weight="500">ABES Cloud Hackathon 2026 · Problem 2 · Zero-Cost Serverless Stack (Vercel Hobby + Neon/Supabase Postgres)</text>
+  <rect x="970" y="24" width="190" height="34" rx="17" fill="#059669"/>
+  <text x="1065" y="46" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">100% ZERO-COST · NO CARD</text>
+
+  <!-- Layer 1: Client / Browser -->
+  <g filter="url(#shadow)">
+    <rect x="40" y="130" width="215" height="270" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="40" y="130" width="215" height="38" rx="14" fill="#e2e8f0"/>
+    <rect x="40" y="152" width="215" height="16" fill="#e2e8f0"/>
+    <text x="147" y="154" text-anchor="middle" fill="#0f172a" font-size="13" font-weight="700">Users &amp; Evaluators</text>
+    <text x="60" y="198" fill="#334155" font-size="12" font-weight="700">Web Browser (Client)</text>
+    <text x="60" y="218" fill="#475569" font-size="11">• Workload form &amp; templates</text>
+    <text x="60" y="236" fill="#475569" font-size="11">• Recharts interactive graphs</text>
+    <text x="60" y="254" fill="#475569" font-size="11">• Client-side PDF report export</text>
+    <text x="60" y="272" fill="#475569" font-size="11">• Shareable /scenario/{id}</text>
+    <text x="60" y="290" fill="#475569" font-size="11">• Side-by-side /compare</text>
+    <line x1="60" y1="312" x2="235" y2="312" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="60" y="335" fill="#1e3a8a" font-size="11" font-weight="700">API Consumers</text>
+    <text x="60" y="353" fill="#475569" font-size="11">• Evaluator script: GET /health</text>
+    <text x="60" y="371" fill="#475569" font-size="11">• curl / Postman: POST /api/estimate</text>
+  </g>
+
+  <!-- Layer 2: Vercel Hobby Boundary -->
+  <rect x="305" y="112" width="560" height="445" rx="18" fill="#eff6ff" stroke="#3b82f6" stroke-width="2" stroke-dasharray="8 5"/>
+  <rect x="325" y="99" width="295" height="26" rx="13" fill="#1d4ed8"/>
+  <text x="472" y="116" text-anchor="middle" fill="#ffffff" font-size="11.5" font-weight="700">VERCEL HOBBY (PaaS · Free Tier · HTTPS)</text>
+
+  <!-- Frontend box -->
+  <g filter="url(#shadow)">
+    <rect x="330" y="145" width="245" height="190" rx="12" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+    <rect x="330" y="145" width="245" height="34" rx="12" fill="#dbeafe"/>
+    <rect x="330" y="165" width="245" height="14" fill="#dbeafe"/>
+    <text x="452" y="167" text-anchor="middle" fill="#1e3a8a" font-size="12" font-weight="700">Frontend UI · Next.js App Router</text>
+    <text x="348" y="200" fill="#0f172a" font-size="11.5" font-weight="600">Pages (React 19 + Tailwind CSS):</text>
+    <text x="348" y="220" fill="#475569" font-size="11">• / (Advisor + 24h Simulator)</text>
+    <text x="348" y="238" fill="#475569" font-size="11">• /how-we-decide (Rules &amp; Rates)</text>
+    <text x="348" y="256" fill="#475569" font-size="11">• /scenarios (Saved Library)</text>
+    <text x="348" y="274" fill="#475569" font-size="11">• /scenario/[id] (Shareable URL)</text>
+    <text x="348" y="292" fill="#475569" font-size="11">• /compare · /login</text>
+    <text x="348" y="318" fill="#1d4ed8" font-size="10.5" font-weight="700">Model: PaaS (Global Edge CDN + SSR)</text>
+  </g>
+
+  <!-- Backend API box -->
+  <g filter="url(#shadow)">
+    <rect x="600" y="145" width="240" height="235" rx="12" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+    <rect x="600" y="145" width="240" height="34" rx="12" fill="#dbeafe"/>
+    <rect x="600" y="165" width="240" height="14" fill="#dbeafe"/>
+    <text x="720" y="167" text-anchor="middle" fill="#1e3a8a" font-size="12" font-weight="700">Backend · Serverless Functions</text>
+    <text x="618" y="200" fill="#0f172a" font-size="11.5" font-weight="600">Stateless Route Handlers:</text>
+    <text x="618" y="220" fill="#059669" font-size="11" font-weight="700">• GET /health</text>
+    <text x="618" y="238" fill="#1d4ed8" font-size="11" font-weight="700">• POST /api/estimate</text>
+    <text x="618" y="256" fill="#334155" font-size="11">• GET/POST /api/scenarios</text>
+    <text x="618" y="274" fill="#334155" font-size="11">• GET/DELETE /api/scenarios/[id]</text>
+    <text x="618" y="292" fill="#334155" font-size="11">• POST /api/parse-workload</text>
+    <text x="618" y="310" fill="#334155" font-size="11">• POST /api/auth/login|logout</text>
+    <text x="618" y="336" fill="#475569" font-size="10.5">Zod validation · HMAC cookie auth</text>
+    <text x="618" y="362" fill="#1d4ed8" font-size="10.5" font-weight="700">Model: PaaS (Scale-to-Zero)</text>
+  </g>
+
+  <!-- Core Engine box -->
+  <g filter="url(#shadow)">
+    <rect x="330" y="365" width="510" height="168" rx="12" fill="#ffffff" stroke="#a5b4fc" stroke-width="1.5"/>
+    <rect x="330" y="365" width="510" height="32" rx="12" fill="#e0e7ff"/>
+    <rect x="330" y="383" width="510" height="14" fill="#e0e7ff"/>
+    <text x="585" y="386" text-anchor="middle" fill="#312e81" font-size="12" font-weight="700">CloudWise Core Engine (Shared Pure TypeScript Modules)</text>
+
+    <rect x="348" y="410" width="148" height="106" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="422" y="432" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="700">abesCloud.ts</text>
+    <text x="422" y="450" text-anchor="middle" fill="#475569" font-size="10">Single Config File</text>
+    <text x="422" y="468" text-anchor="middle" fill="#475569" font-size="10">70% target util</text>
+    <text x="422" y="484" text-anchor="middle" fill="#475569" font-size="10">Min 1 inst · 1h delay</text>
+    <text x="422" y="500" text-anchor="middle" fill="#475569" font-size="10">ABES Rate Card</text>
+
+    <rect x="511" y="410" width="148" height="106" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="585" y="432" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="700">costs.ts + recommend.ts</text>
+    <text x="585" y="450" text-anchor="middle" fill="#475569" font-size="10">Rules S1–S4, D1–D4</text>
+    <text x="585" y="468" text-anchor="middle" fill="#475569" font-size="10">30-day breakdown</text>
+    <text x="585" y="484" text-anchor="middle" fill="#475569" font-size="10">Mixed-plan optimizer</text>
+    <text x="585" y="500" text-anchor="middle" fill="#475569" font-size="10">48-mo break-even</text>
+
+    <rect x="674" y="410" width="148" height="106" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="748" y="432" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="700">simulator.ts</text>
+    <text x="748" y="450" text-anchor="middle" fill="#475569" font-size="10">24-hour elasticity</text>
+    <text x="748" y="468" text-anchor="middle" fill="#475569" font-size="10">1h scale-up lag</text>
+    <text x="748" y="484" text-anchor="middle" fill="#475569" font-size="10">Waste % &amp; savings</text>
+    <text x="748" y="500" text-anchor="middle" fill="#475569" font-size="10">SLA breach hours</text>
+  </g>
+
+  <!-- Layer 3: Database + External Optional Services -->
+  <g filter="url(#shadow)">
+    <rect x="915" y="130" width="245" height="190" rx="14" fill="#ffffff" stroke="#10b981" stroke-width="2"/>
+    <rect x="915" y="130" width="245" height="36" rx="14" fill="#d1fae5"/>
+    <rect x="915" y="152" width="245" height="14" fill="#d1fae5"/>
+    <text x="1037" y="153" text-anchor="middle" fill="#065f46" font-size="12" font-weight="700">Cloud Database · DBaaS</text>
+    <text x="935" y="192" fill="#0f172a" font-size="12" font-weight="700">Neon / Supabase PostgreSQL</text>
+    <text x="935" y="212" fill="#475569" font-size="11">• Free Tier (no card, TLS)</text>
+    <text x="935" y="230" fill="#475569" font-size="11">• Table: scenarios (JSONB)</text>
+    <text x="935" y="248" fill="#475569" font-size="11">• Persists saved workloads</text>
+    <text x="935" y="266" fill="#475569" font-size="11">• Backs /scenario/{id} &amp; /compare</text>
+    <text x="935" y="294" fill="#059669" font-size="10.5" font-weight="700">Model: PaaS / DBaaS (Serverless)</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="915" y="345" width="245" height="115" rx="14" fill="#ffffff" stroke="#a78bfa" stroke-width="1.5"/>
+    <rect x="915" y="345" width="245" height="32" rx="14" fill="#ede9fe"/>
+    <rect x="915" y="363" width="245" height="14" fill="#ede9fe"/>
+    <text x="1037" y="366" text-anchor="middle" fill="#5b21b6" font-size="11.5" font-weight="700">Optional AI Bonus (Free)</text>
+    <text x="935" y="399" fill="#0f172a" font-size="11.5" font-weight="700">Hugging Face Inference API</text>
+    <text x="935" y="417" fill="#475569" font-size="10.5">• Plain-English → JSON form fill</text>
+    <text x="935" y="434" fill="#475569" font-size="10.5">• Fallback: deterministic rule parser</text>
+    <text x="935" y="450" fill="#6d28d9" font-size="10" font-weight="700">Model: SaaS / Managed AI API</text>
+  </g>
+
+  <!-- Layer 4: Source Code & CI/CD -->
+  <g filter="url(#shadow)">
+    <rect x="40" y="582" width="1120" height="72" rx="14" fill="#0f172a"/>
+    <text x="65" y="611" fill="#f8fafc" font-size="13" font-weight="700">Source Control &amp; CI/CD  —  GitHub (Public Repo · SaaS Free)</text>
+    <text x="65" y="633" fill="#cbd5e1" font-size="11.5">Push commit to main  →  Vercel auto-builds Next.js  →  Sets VERCEL_GIT_COMMIT_SHA  →  Exposed on GET /health  ·  Env vars stored in Vercel Dashboard (zero secrets in repo)</text>
+  </g>
+
+  <!-- Arrows -->
+  <line x1="255" y1="225" x2="328" y2="225" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#arrowBlue)"/>
+  <text x="291" y="216" text-anchor="middle" fill="#1e3a8a" font-size="10" font-weight="600">HTTPS</text>
+
+  <line x1="255" y1="345" x2="303" y2="345" stroke="#334155" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <path d="M 255 345 L 285 345 L 285 352 L 598 352" fill="none" stroke="#334155" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
+
+  <line x1="575" y1="240" x2="598" y2="240" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arrowBlue)"/>
+  <line x1="720" y1="380" x2="720" y2="365" stroke="#4338ca" stroke-width="1.8"/>
+  <line x1="840" y1="225" x2="913" y2="225" stroke="#059669" stroke-width="2.2" marker-end="url(#arrowGreen)"/>
+  <text x="876" y="216" text-anchor="middle" fill="#065f46" font-size="10" font-weight="600">TLS SQL</text>
+
+  <path d="M 840 295 L 875 295 L 875 402 L 913 402" fill="none" stroke="#6d28d9" stroke-width="1.8" stroke-dasharray="5 3" marker-end="url(#arrow)"/>
+  <text x="877" y="421" text-anchor="middle" fill="#5b21b6" font-size="9.5" font-weight="600">HTTPS</text>
+
+  <line x1="585" y1="580" x2="585" y2="559" stroke="#334155" stroke-width="2.2" marker-end="url(#arrow)"/>
+</svg>
