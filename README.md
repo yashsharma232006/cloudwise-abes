@@ -37,7 +37,7 @@ All recommendation rules (`S1–S4`, `D1–D4`) are defined in [`src/lib/cloudwi
 
 ## 3. Technical Architecture
 
-![CloudWise Architecture Diagram](docs/architecture.svg)
+![CloudWise Architecture Diagram](docs/architecture.png)
 
 | Layer | Platform / Technology | Service Model | Why Chosen |
 | --- | --- | --- | --- |
@@ -165,7 +165,7 @@ Optional stateless HMAC-signed cookie authentication for `/login` using environm
 - **Health Endpoint:** https://cloudwise-abes-lake.vercel.app/health
 - **Public GitHub Repository:** https://github.com/yashsharma232006/cloudwise-abes
 - **Demo Video (2–3 min):** `[ADD UNLISTED YOUTUBE OR DRIVE URL]`
-- **Architecture Diagram:** [`docs/architecture.svg`](docs/architecture.svg) (export PNG via browser or submit `docs/architecture.png`)
+- **Architecture Diagram:** [docs/architecture.png](docs/architecture.png) (also vector source at [`docs/architecture.svg`](docs/architecture.svg))
 
 ---
 
