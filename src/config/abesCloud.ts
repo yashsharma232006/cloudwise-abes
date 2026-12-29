@@ -206,5 +206,5 @@ export const PROJECT_METADATA = {
   problemTitle: "CloudWise — Service-Model & Cost Advisor",
   course: "Fundamental Cloud Computing (25VA302)",
   institution: "ABES Engineering College, Ghaziabad",
-  defaultRollNo: process.env.ROLL_NO || "UNSET_ROLL_NO",
+  defaultRollNo: process.env.ROLL_NO || "2500320101347",
 };

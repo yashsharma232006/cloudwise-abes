@@ -8,8 +8,8 @@
 | Full name | `Yash Sharma` |
 | Section | `CSE 3` |
 | Problem chosen | `2 CloudWise` |
-| Deployed frontend URL | `https://<your-app>.vercel.app` |
-| Backend /health URL | `https://<your-app>.vercel.app/health` |
+| Deployed frontend URL | `https://cloudwise-abes-lake.vercel.app/` |
+| Backend /health URL | `https://cloudwise-abes-lake.vercel.app/health` |
 | Public GitHub repository URL | `https://github.com/yashsharma232006/cloudwise-abes` |
 | Demo video link (2 to 3 min) | Unlisted YouTube or Google Drive (Anyone with link can view) |
 | Architecture diagram | Upload `docs/architecture.png` (or PDF exported from `docs/architecture.svg`) |

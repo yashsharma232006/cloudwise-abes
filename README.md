@@ -161,8 +161,8 @@ Optional stateless HMAC-signed cookie authentication for `/login` using environm
 
 ## 7. Important Links
 
-- **Live Deployed Frontend:** `[ADD YOUR VERCEL URL]`
-- **Health Endpoint:** `[ADD YOUR VERCEL URL]/health`
+- **Live Deployed Frontend:** https://cloudwise-abes-lake.vercel.app/
+- **Health Endpoint:** https://cloudwise-abes-lake.vercel.app/health
 - **Public GitHub Repository:** https://github.com/yashsharma232006/cloudwise-abes
 - **Demo Video (2–3 min):** `[ADD UNLISTED YOUTUBE OR DRIVE URL]`
 - **Architecture Diagram:** [`docs/architecture.svg`](docs/architecture.svg) (export PNG via browser or submit `docs/architecture.png`)
